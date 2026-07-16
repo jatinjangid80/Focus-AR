@@ -456,6 +456,13 @@ export default function App() {
           )}
         </AnimatePresence>
       </div>
+
+      {/* Footer */}
+      <div className="absolute bottom-6 w-full text-center z-50 pointer-events-none">
+        <p className="text-white/40 text-[10px] font-light tracking-[0.3em] uppercase">
+          Created by Jatin Jangid
+        </p>
+      </div>
     </div>
   );
 }

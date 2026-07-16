@@ -1,0 +1,8 @@
+{
+  "name": "Focus AR",
+  "description": "An AR photo tourism app that identifies landmarks and fetches historical information with narration.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
